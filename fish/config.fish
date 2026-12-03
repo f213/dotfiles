@@ -37,3 +37,6 @@ end
 set -gx PATH $PATH /Users/f213/.lmstudio/bin
 # End of LM Studio CLI section
 
+
+# uv sets DYLD_FALLBACK_LIBRARY_PATH from this file; SIP strips DYLD_* exported here
+set -gx UV_ENV_FILE ~/.config/uv/macos.env
