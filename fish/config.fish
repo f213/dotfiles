@@ -33,13 +33,6 @@ for f in (find ~/.config/fish/f213/ -type f  -name '*.fish')
 end
 
 
-# pnpm
-set -gx PNPM_HOME "/Users/f213/Library/pnpm"
-if not string match -q -- $PNPM_HOME $PATH
-  set -gx PATH "$PNPM_HOME" $PATH
-end
-# pnpm end
-
 # Added by LM Studio CLI (lms)
 set -gx PATH $PATH /Users/f213/.lmstudio/bin
 # End of LM Studio CLI section
